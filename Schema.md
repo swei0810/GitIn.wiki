@@ -50,7 +50,7 @@
 |      id     |  integer  |      not null, primary key     |
 |   user_id   |  integer  | not null, indexed, foreign key |
 |    title    |   string  |            not null            |
-|   company   |   string  |            not null            |  #####Company has many employees
+|  company_id |  integer  |            not null            |  #####Company has many employees
 |   location  |   string  |            not null            |
 |  start_date |  integer  |            not null            |
 |   end_date  |  integer  |            optional            |
