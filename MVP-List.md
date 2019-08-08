@@ -8,22 +8,22 @@ GitIn, a LinkedIn clone, is a social media application for software engineers th
    * Users can sign in as a guest to tour the website
    * Users cannot look at other users' profile or company's page when not logged in -> redirect to /
 
-### 3. User's profile page (3 days, 08/01 - 08/03/2019)
+### 3. User's profile page (1 day, 08/01/2019)
    * Users have a public profile with their picture, summary, education, experience, skills etc. 
 
-### 4. Experience / Education Items
+### 4. Experience / Education Items (5days, 08/02 - 08/07/2019)
    * Each section of the profile page will have its own form that a user can fill it. It will be optional to fill out all the aspects.
 
-### 5. Dashboard and posts
+### 5. Dashboard and posts (2 days, 08/06 - 08/07/2019)
    * Dashboard contains posts from other users and companies that the user is following
    * Users can create/like/comment on a post 
 
-### 6. Logic for 1st/2nd/3rd degree connections (Manage your network) (3 days, 08/04 -08/06/2019)
+### 6. Logic for 1st/2nd/3rd degree connections (Manage your network) (2 days, 08/08 - 08/09/2019)
    * Users can connect with other users 
    * Upon looking at other user's profile, it will show the degree of connection between the two users 
    * Users can only view the full profile of their 1st connections (?)
 
-### 7. Endorsements (2 days, 08/07-08/08/2019)
+### 7. Endorsements (  )
    * Users cannot endorse their own skills 
    * Users can endorse multiple skills of another user, but only once for each skill 
 
